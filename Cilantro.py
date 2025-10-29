@@ -1,17 +1,16 @@
 # Cilantro Soap Debate Program
 
 print("Welcome to the Cilantro Soap Debate.")
-print("Let's see which side you are on.")
 
 print("\nHow does cilantro taste to you?")
-print("1. Fresh and delicious")
+print("1. good ")
 print("2. Like soap")
 print("3. I have never tried it")
 
 choice = input("Enter 1, 2, or 3: ")
 
 if choice == "1":
-    print("\nYou think cilantro tastes fresh and delicious.")
+    print("\nYou think cilantro tastes good.")
     print("You are part of the group that enjoys its strong flavor.")
     print("Try using cilantro in tacos, salads, or fresh salsa.")
 
